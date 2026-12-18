@@ -4,11 +4,11 @@
     "name": "Status da Barbearia Barx",
     "language": "pt-BR",
     "url": "https://status-barbershop.barx.com.br/",
-    "updated_at": "2026-12-18T16:52:29Z"
+    "updated_at": "2026-12-18T22:36:35Z"
   },
   "status": {
-    "indicator": "unknown",
-    "description": "Não há dados atualizados sobre alguns sistemas."
+    "indicator": "major",
+    "description": "Há sistemas com interrupção no momento."
   },
   "groups": [
     {
@@ -41,9 +41,9 @@
       "id": "assistente",
       "name": "Assistente de atendimento",
       "group": "barbearia",
-      "status": "unknown",
-      "verified_at": null,
-      "fresh_until": null
+      "status": "partial_outage",
+      "verified_at": "2026-12-18T22:25:00Z",
+      "fresh_until": "2026-12-21T22:25:00Z"
     },
     {
       "id": "site",
@@ -62,5 +62,24 @@
       "fresh_until": null
     }
   ],
-  "incidents": []
+  "incidents": [
+    {
+      "id": "2026-12-17-assistente-envio",
+      "title": "Assistente de atendimento: envio de mensagens aos clientes com falhas",
+      "status": "investigating",
+      "impact": "partial_outage",
+      "components": [
+        "assistente"
+      ],
+      "started_at": "2026-12-17T04:34:00Z",
+      "resolved_at": null,
+      "updates": [
+        {
+          "at": "2026-12-18T22:25:00Z",
+          "status": "investigating",
+          "message": "O envio de mensagens do assistente de atendimento aos clientes está falhando desde 17/12. Estamos investigando a causa."
+        }
+      ]
+    }
+  ]
 }
